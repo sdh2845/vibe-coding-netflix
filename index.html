@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Now Playing Movies</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">동현이의 NETFLIX STYLE PAGE</div>
+      <h1>현재 상영 영화</h1>
+    </header>
+
+    <main class="container">
+      <section id="hero-banner" class="hero-banner" aria-live="polite"></section>
+
+      <section class="carousel-section">
+        <h2>인기 급상승</h2>
+        <div id="carousel-trending" class="carousel-row" aria-live="polite"></div>
+      </section>
+
+      <section class="carousel-section">
+        <h2>높은 평점</h2>
+        <div id="carousel-top-rated" class="carousel-row" aria-live="polite"></div>
+      </section>
+
+      <section class="carousel-section">
+        <h2>곧 종료</h2>
+        <div id="carousel-leaving" class="carousel-row" aria-live="polite"></div>
+      </section>
+
+      <section class="recommend-section">
+        <h2>오늘의 추천 TOP 3</h2>
+        <div id="recommend-grid" class="recommend-grid" aria-live="polite"></div>
+      </section>
+
+      <h2 class="list-title">전체 상영작</h2>
+      <section class="controls" aria-label="정렬 및 필터">
+        <label>
+          정렬
+          <select id="sort-select">
+            <option value="popularity_desc">인기도 높은순</option>
+            <option value="rating_desc">평점 높은순</option>
+            <option value="release_desc">최신 개봉순</option>
+            <option value="title_asc">제목 가나다순</option>
+          </select>
+        </label>
+        <label>
+          장르
+          <select id="genre-select">
+            <option value="all">전체 장르</option>
+          </select>
+        </label>
+      </section>
+      <p id="status" class="status">영화 목록을 불러오는 중...</p>
+      <section id="movie-grid" class="movie-grid" aria-live="polite"></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
